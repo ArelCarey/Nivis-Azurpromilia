@@ -15,7 +15,7 @@
   <a href="https://discord.gg/bD4PcgvSU">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord" />
   </a>
-  <img src="https://img.shields.io/badge/v1.0.0-111111?style=for-the-badge" alt="v1.0.0" />
+  <img src="https://img.shields.io/badge/v1.0.1-111111?style=for-the-badge" alt="v1.0.1" />
 </p>
 
 </div>
@@ -32,8 +32,8 @@
 ## Usage
 
 1. Join the Discord server above.
-2. Run `Nivis-Loader.exe` before starting the game.
-3. Wait until loading hits `100%` and tells you to open the game.
+2. Run `Nivis-Loader.exe` (it automatically requests Administrator privileges via UAC).
+3. Wait until loading hits `100%` and tells you to open the game (any already-running `AzurPromilia.exe` will be closed automatically before waiting).
 4. Launch `AzurPromilia.exe`. The loader injects automatically and closes once done.
 
 **Default Hotkeys**
@@ -55,7 +55,7 @@
 - **Kill Aura** — Auto-attack enemies in range (`5–80m`, max `1–20` targets, `0.2–2.0s` interval); skips Shiny Kibos by default with toggles for Shiny & Variant Kibos
 
 ### Movement & Teleport
-- **Map Teleport** — Hover anywhere on the world map and press the hotkey to teleport and snap to ground (optional auto-close map)
+- **Map Teleport** — Hover anywhere on the world map (including across different Big World maps) and press the hotkey to teleport and snap to ground (optional auto-close map)
 - **Free Flight** — `WASD` move, `Space` / `Ctrl` up & down, `Shift` boost (`5–60 m/s`)
 - **Move Speed** — Ground speed multiplier (`1.0x–10.0x`)
 - **XYZ & Quest Teleport** — Enter coordinates, grab current position, ground snap, or jump straight to your tracked quest
@@ -65,6 +65,7 @@
 - **ESP** — Runs at native game FPS (`30–500m` range): Box, HP bar, Name, Distance, Interactable items
 - **Shiny Kibo Marker** — Shows Shiny / Variant Kibos at any distance
 - **Kibo Egg Overlay** — Shows eggs across the map with off-screen direction arrows, independent of ESP
+- **Purple / Random Chest Overlay** — Shows unopened daily random / purple chests across the current Big World map with 3D icons and off-screen direction arrows, independent of ESP
 - **FPS Unlocker** — Disable VSync, uncapped or custom cap (`30–360 FPS`)
 - **Hide Game UI** — Clean screen for screenshots
 - **Combat Filters** — Skip ultimate camera cut-ins, hide damage numbers
@@ -76,6 +77,8 @@
 - **Auto-Pickup** (`1–70m`, `0.2–3.0s`) — Individual filters for drops & Kibo eggs (silent pickup), breakables/resources, chests, and oculus/collectibles
 - **Auto-Puzzle** (`10–120m`, `0.3–5.0s` delay) — Auto-solve nearby puzzles, claim rewards, or solve/teleport from the nearby list
 - **Kibo Egg Radar** — Scans the whole map for both specific and normal Kibo eggs (ignores decorative props), with nearest-egg teleport and a sorted list
+- **Purple / Random Chest Radar & Teleport** — Automatically scans the entire current Big World map (ignoring AOI distance) for unopened random / purple chests with live refresh, 3D icons, off-screen direction arrows, nearest-chest teleport, and a distance-sorted one-click teleport list
+- **Auto-Capture Kibo (Catalog Auto-Collection)** — Reads real server-side Kibo catalog progress, filters to capturable wild Kibos labeled by Big World map (with search & "incomplete rewards only" filter), automatically searches and switches across Big World maps to teleport to habitats, throws Star-Bond Cards (4 card strategies or specific card, configurable retries), and stops upon reaching the target collection count with optional auto-claim of catalog rewards
 
 ### Auto-Explore
 - Automated route for the current map covering **Transfer Points**, **Collectibles**, **Chests**, and **Puzzles**
@@ -94,5 +97,5 @@
 - **Portable Panels** — Quick shortcuts for Shop, Entrust Shop, Cooking, Mail, Party, Kibo Box, Home Center, Home Tech, and Quick Craft
 
 ### Workspace & Settings
-- **Master Switch** & **Story Protection** (pauses combat, auto-skip, and automation when you want to watch story)
-- **Feature Search**, **UI Scale** (`0.80x–1.50x`), custom hotkeys, and local config save/load (`%APPDATA%\Nivis\config.ini`)
+- **Story Protection** — One-click pause for combat, auto-skip, and automation when you want to watch story (customizable hotkey)
+- **UI Fonts & Scale** — `9` built-in curated font presets with instant live switching, UI scale (`0.80x–1.50x`), feature search, custom hotkeys, and local config save/load (`%APPDATA%\Nivis\config.ini`)
